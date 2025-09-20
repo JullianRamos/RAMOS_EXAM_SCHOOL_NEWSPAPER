@@ -1,0 +1,45 @@
+/* Kid-Friendly Theme */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap');
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background-color: #f0f8ff; /* AliceBlue */
+}
+
+.navbar {
+    background-color: #4682b4; /* SteelBlue */
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: #fff !important;
+}
+
+.card-header {
+    background-color: #ffdead; /* NavajoWhite */
+    border-bottom: 2px solid #f4a460; /* SandyBrown */
+}
+
+.btn-primary {
+    background-color: #ff6347; /* Tomato */
+    border-color: #ff6347;
+}
+
+.btn-primary:hover {
+    background-color: #e5533d;
+    border-color: #e5533d;
+}
+
+.btn-info {
+    background-color: #20b2aa; /* LightSeaGreen */
+    border-color: #20b2aa;
+}
+
+.btn-info:hover {
+    background-color: #1ca098;
+    border-color: #1ca098;
+}
+
+.container h1 {
+    color: #4682b4; /* SteelBlue */
+}
